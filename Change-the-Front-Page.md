@@ -1,0 +1,4 @@
+- change the file in assets/group-bg to your front page photo of choice
+  - in assets/styles.css, change the .group-photo padding to be (image height / image width x container width) (your container width is probably 100). this is so that the image automatically rescales with varying browser dimensions.
+- also in the assets folder, change the images on the front page to your own members. (typically, you will be rotating the images and text on the front page regularly to add advertisements/details about recent events)
+  - in index.html, you can directly edit text and attach new images onto the front page
