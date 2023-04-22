@@ -7,4 +7,4 @@ The main purpose of the wiki is to serve as a documentation for future years on 
 The steps to customize the website are categorized as follows:
 - Change the Front Page
 - Change the Other Pages
-- Add Your own Service Projects
+- Add Your Own Service Projects
